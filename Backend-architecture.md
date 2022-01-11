@@ -29,7 +29,7 @@ Layers are built on interfaces. This is also very convenient for testing purpose
 
 The layers can change, but the idea is that all layers are towards to center, where the Core of the application is. It represents the business and behavior objects.
 
-#### Layers in LearnASL
+### Layers in LearnASL
 * Test
   It is used for testing purposes.
   * References: all other layers.
