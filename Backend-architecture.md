@@ -47,6 +47,9 @@ The layers can change, but the idea is that all layers are towards to center, wh
        global exception handling, authorization, authentication...
      * Properties: define the launch settings for the Http Server.
   * References: Core
+  * Dependencies:
+     * Api Rest: Asp.Net Core 5.0
+     * Documentation: Swagger
 
 * Core
 
