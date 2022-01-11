@@ -29,12 +29,15 @@ Layers are built on interfaces. This is also very convenient for testing purpose
 
 The layers can change, but the idea is that all layers are towards to center, where the Core of the application is. It represents the business and behavior objects.
 
-### Layers in LearnASL
+#### LearnASL's Layers
 * Test
+
   It is used for testing purposes.
   * References: all other layers.
   * Dependencies: xUnit.
+
 * Api
+
   It is similar to view layer. It is the layer that will allow a client 
   to interact with the application.
   * Reponsabilities (as directories):
@@ -44,7 +47,9 @@ The layers can change, but the idea is that all layers are towards to center, wh
        global exception handling, authorization, authentication...
      * Properties: define the launch settings for the Http Server.
   * References: Core
+
 * Core
+
   It is the center part of the architecture. 
   It contains the definition of all the entities of the application, 
   both contracts for the Api communication with the clients and the 
@@ -74,7 +79,9 @@ The layers can change, but the idea is that all layers are towards to center, wh
      * ValidationAttributes: attributes to validate models.
   * References: None
   * Dependencies: None
+
 * Infrastructure
+
   Concrete implementations of all the services needed by the app to 
   work.
   * Responsabilities (as directories):
