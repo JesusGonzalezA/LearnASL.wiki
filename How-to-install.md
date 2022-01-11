@@ -21,14 +21,19 @@ You can configure all env variables in [this file](https://github.com/JesusGonza
 Save this json in a file called secrets.json in backend/Api. Configure the values correctly.
 ```json
 {
-   "TokenOptions__SecurityKey": "<random-security-key>",
-   "PasswordOptions__SaltSize": 16,
-   "PasswordOptions__KeySize": 32,
-   "PasswordOptions__Iterations": 10000,
-   "EmailOptions__UserName": "<your-email-client-username>",
-   "EmailOptions__Port": "<your-email-client-port>",
-   "EmailOptions__Password": "<your-email-client-password>",
-   "EmailOptions__Host": "<your-email-client-host>",
+   "TokenOptions": {
+      "SecurityKey": "<random-security-key>"
+   },
+   "PasswordOptions": {
+      "SaltSize": 16,
+      "KeySize": 32,
+      "Iterations": 10000
+   },
+   "EmailOptions": {
+      "UserName": "<your-email-client-username>",
+      "Port": "<your-email-client-port>",
+      "Password": "<your-email-client-password>"
+   },
    "DatabaseConnectionString": "<your-database-connection-string>"
 }
 ```
