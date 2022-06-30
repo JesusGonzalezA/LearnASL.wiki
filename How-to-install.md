@@ -7,7 +7,7 @@
 * SQL Server or similar. You can use a docker image like. Read this [article](https://docs.microsoft.com/en-us/azure/azure-sql-edge/disconnected-deployment)
 
 ## Configure env variables
-You can configure all env variables in [this file](https://github.com/JesusGonzalezA/LearnASL/blob/main/backend/Api/appsettings.json). However, this is not the correct way. For non production cases, you can use the [Secret Manager tool by Microsoft](https://docs.microsoft.com/en-us/aspnet/core/security/app-secrets?view=aspnetcore-6.0&tabs=linux#enable-secret-storage). 
+I use [this file](https://github.com/JesusGonzalezA/LearnASL/blob/main/backend/Api/appsettings.json) to set the variables that could be public, as they don't contain any password or field that could compromise the security of the application. To store the rest of variables, I use the [Secret Manager tool by Microsoft](https://docs.microsoft.com/en-us/aspnet/core/security/app-secrets?view=aspnetcore-6.0&tabs=linux#enable-secret-storage). 
 
 ### Configuring the Secret Manager tool
 > :wave: Help
