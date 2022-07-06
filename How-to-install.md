@@ -54,7 +54,7 @@ cd backend/Infrastructure
 ## If you want to use your own migration
 dotnet ef migrations add "<your-migration-name>" -s ../Api
 
-dotnet database update -s ../Api
+dotnet ef database update -s ../Api
 ```
 
 ### Populate the database
